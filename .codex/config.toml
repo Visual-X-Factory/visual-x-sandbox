@@ -1,0 +1,26 @@
+[agents]
+max_threads = 6
+
+[agents.product]
+description = "Clarify project requirements and acceptance criteria."
+config_file = "agents/product.toml"
+
+[agents.architect]
+description = "Design a minimal solution compatible with the project."
+config_file = "agents/architect.toml"
+
+[agents.engineer]
+description = "Implement a scoped change and run relevant checks."
+config_file = "agents/engineer.toml"
+
+[agents.qa]
+description = "Independently validate behavior and acceptance criteria."
+config_file = "agents/qa.toml"
+
+[agents.security]
+description = "Review security and operational risks independently."
+config_file = "agents/security.toml"
+
+[agents.release]
+description = "Assess release readiness and prepare deployment and rollback plans."
+config_file = "agents/release.toml"
